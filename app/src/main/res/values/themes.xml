@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/accent_green</item>
+        <item name="colorSecondaryVariant">@color/accent_green_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:colorBackground">@color/background_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <item name="android:statusBarColor">@color/primary_blue_dark</item>
+        <item name="android:navigationBarColor">@color/background_primary</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar" />
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.Material3.Light" />
+
+    <!-- Estilos para botones -->
+    <style name="BaseButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:elevation">2dp</item>
+        <item name="rippleColor">@color/gray_300</item>
+    </style>
+
+    <style name="NumberButton" parent="BaseButton">
+        <item name="android:backgroundTint">@color/button_number</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/gray_300</item>
+    </style>
+
+    <style name="OperatorButton" parent="BaseButton">
+        <item name="android:backgroundTint">@color/button_operator</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="EqualsButton" parent="BaseButton">
+        <item name="android:backgroundTint">@color/button_equals</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

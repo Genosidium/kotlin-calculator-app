@@ -1,0 +1,26 @@
+<resources>
+<string name="app_name">Calculadora Kotlin</string>
+<string name="title_activity_history">Historial</string>
+
+<!-- Botones -->
+<string name="btn_clear">Limpiar</string>
+<string name="btn_history">Historial</string>
+<string name="btn_equals">Igual</string>
+<string name="btn_backspace">Borrar</string>
+
+<!-- Mensajes -->
+<string name="error_division_zero">División por cero</string>
+<string name="error_invalid_expression">Expresión inválida</string>
+<string name="error_invalid_number">Formato de número inválido</string>
+<string name="msg_enter_expression">Ingresa una expresión</string>
+<string name="msg_history_cleared">Historial limpiado</string>
+<string name="msg_no_history">No hay operaciones en el historial</string>
+
+<!-- Historial -->
+<string name="title_clear_history">Limpiar Historial</string>
+<string name="msg_confirm_clear_history">¿Estás seguro de que quieres eliminar todas las operaciones del historial?</string>
+<string name="btn_yes">Sí</string>
+<string name="btn_cancel">Cancelar</string>
+<string name="operations_count">Operaciones guardadas: %1$d/30</string>
+<string name="empty_history_message">No hay operaciones en el historial\n\nRealiza cálculos para verlos aquí</string>
+</resources>
